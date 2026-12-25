@@ -97,7 +97,7 @@ erDiagram
 Mono-C-MVC-project/
 ├── ProjectMono/
 │   ├── ProjectMono.sln
-│   ├── ProjectMono/
+│   ├── ProjectMono/                 # MVC application
 │   │   ├── Controllers/
 │   │   ├── Models/
 │   │   ├── Views/
@@ -106,7 +106,7 @@ Mono-C-MVC-project/
 │   │   ├── Program.cs
 │   │   ├── Startup.cs
 │   │   └── appsettings.json
-│   └── Project.Service/
+│   └── Project.Service/             # Service and data access library
 │       └── Models/
 │           ├── DbContext.cs
 │           ├── IVehicleMakeRepository.cs
@@ -117,8 +117,8 @@ Mono-C-MVC-project/
 │           └── VehicleModel.cs
 ├── SQL/
 │   └── Create_me.sql
-├── mono/
-├── dokumentcija.odt
+├── mono/                            # Additional .NET Framework 4.7.2 project
+├── dokumentcija.odt                # Original project feedback
 └── README.md
 ```
 
@@ -183,8 +183,7 @@ Potential improvements include migrating to a supported .NET version, completing
 
 ## Author
 
-**Igor Jerčić**
-
+**Igor Jerčić**  
 [GitHub](https://github.com/IgorDWplp)
 
 Originally developed as an MVC architecture project for Sfera Adria.
